@@ -3,6 +3,7 @@
 Tugas Besar Sistem Terintegrasi 2026/2027 Ganjil, Kelompok 5.
 
 Repository: https://github.com/Joshpeter14/Tugas-Besar-Sistem-Terintegrasi-Kelompok-5
+URL Service Antrean (Vercel): https://tugas-besar-sistem-terintegrasi-kel.vercel.app
 
 Sistem terdiri dari dua service yang berkomunikasi lewat HTTP REST API (GET, POST, PUT, DELETE):
 
@@ -41,7 +42,8 @@ npm start
 Pastikan `ANTREAN_API_KEY` di `service-rekam/.env` sama dengan `API_KEY` di `service-antrean/.env`.
 
 Lalu buka:
-- Swagger Service Antrean: http://localhost:3000/docs
+- Swagger Service Antrean (Vercel): https://tugas-besar-sistem-terintegrasi-kel.vercel.app/docs
+- Swagger Service Antrean (Lokal): http://localhost:3000/docs
 - Swagger Service Rekam: http://localhost:4000/docs
 - Postman: import [`docs/postman/Klinik.postman_collection.json`](docs/postman/Klinik.postman_collection.json)
 

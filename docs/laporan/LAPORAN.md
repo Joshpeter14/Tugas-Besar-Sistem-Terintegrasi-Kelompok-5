@@ -9,8 +9,8 @@
 | (Anggota 3) | | Arsitektur, dokumentasi API, Postman, tes integrasi, laporan |
 
 **Repository:** https://github.com/Joshpeter14/Tugas-Besar-Sistem-Terintegrasi-Kelompok-5
-**URL Service Antrean (Vercel):** https://(isi).vercel.app
-**Swagger:** https://(isi).vercel.app/docs dan http://localhost:4000/docs
+**URL Service Antrean (Vercel):** https://tugas-besar-sistem-terintegrasi-kel.vercel.app
+**Swagger:** https://tugas-besar-sistem-terintegrasi-kel.vercel.app/docs dan http://localhost:4000/docs
 
 ---
 
@@ -77,11 +77,11 @@ Tes integrasi (`npm test`) menyalakan kedua service dan menjalankan 14 skenario,
 - Tabel di Supabase Table Editor
 - Halaman project di Vercel (status Ready, Root Directory `service-antrean`)
 - Environment Variables di Vercel (nilai rahasia **disensor**)
-- Respons `https://<url>.vercel.app/api/health` dengan `storage: supabase`
+- Respons `https://tugas-besar-sistem-terintegrasi-kel.vercel.app/api/health` dengan `storage: supabase`
 - Respons `http://localhost:4000/api/health` yang menunjukkan `antrean.status: ok` ke URL Vercel
 
 ## 5. Dokumentasi API (Kriteria B.4)
-- Swagger UI Service Antrean: `https://<url>.vercel.app/docs`
+- Swagger UI Service Antrean: `https://tugas-besar-sistem-terintegrasi-kel.vercel.app/docs`
 - Swagger UI Service Rekam: `http://localhost:4000/docs`
 - Koleksi Postman: `docs/postman/Klinik.postman_collection.json`
 
